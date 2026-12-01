@@ -2,6 +2,7 @@
 import type { Metadata, Viewport } from 'next';
 import { NextIntlClientProvider } from 'next-intl';
 import { getLocale, getTranslations } from 'next-intl/server';
+import { Footer } from '@/components/footer';
 import { Header } from '@/components/header';
 import './globals.css';
 
@@ -20,6 +21,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <NextIntlClientProvider>
           <Header />
           <main className="container">{children}</main>
+          <Footer />
         </NextIntlClientProvider>
       </body>
     </html>

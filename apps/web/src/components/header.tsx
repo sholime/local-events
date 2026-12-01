@@ -13,9 +13,12 @@ export async function Header() {
       <nav>
         <LanguagePicker />
         {user ? (
-          <form action="/auth/sign-out" method="post">
-            <button className="button secondary" type="submit">{t('header.signOut')}</button>
-          </form>
+          <>
+            <Link href="/account" className="button secondary">{t('header.account')}</Link>
+            <form action="/auth/sign-out" method="post">
+              <button className="button secondary" type="submit">{t('header.signOut')}</button>
+            </form>
+          </>
         ) : (
           <Link href="/sign-in" className="button secondary">{t('header.signIn')}</Link>
         )}

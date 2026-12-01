@@ -7,12 +7,14 @@
     "title": "Welcome",
     "intro": "Events from your venue will show up here.",
     "signedInAs": "You are signed in as {name}.",
-    "signIn": "Sign in"
+    "signIn": "Sign in",
+    "accountDeleted": "Your account has been deleted."
   },
   "header": {
     "signIn": "Sign in",
     "signOut": "Sign out",
-    "language": "Language"
+    "language": "Language",
+    "account": "My account"
   },
   "signIn": {
     "title": "Sign in",
@@ -26,5 +28,66 @@
     "invalidEmail": "Enter a valid email address.",
     "failed": "Sign-in failed. Please try again.",
     "linkExpired": "The sign-in link has expired or was already used. Ask for a new one."
+  },
+  "footer": {
+    "privacy": "Privacy"
+  },
+  "privacy": {
+    "title": "Privacy notice",
+    "updated": "Last updated: 1 December 2026.",
+    "draft": "Draft: before launch, the controller must be filled in and the text reviewed by a lawyer.",
+    "sections": {
+      "controller": {
+        "title": "Who processes your data",
+        "body": "The controller is [name, address and contact email, to be filled in before launch]. Venues that use the app see the data of people who reserve a table or sign up for a tournament there."
+      },
+      "data": {
+        "title": "What we collect",
+        "body": "Your email address, the name you show and your chosen language. If you sign in with Google, also the name on your Google account. As you use the app: reservations, tournament sign-ups, results and which venues you visited."
+      },
+      "purpose": {
+        "title": "Why",
+        "body": "So you have an account, can reserve tables and join tournaments, so the venue knows who is coming, and so we can tell you when your match is next or your reservation is confirmed. We do not sell your data or use it for ads."
+      },
+      "basis": {
+        "title": "Legal basis",
+        "body": "Providing the service you ask for (account, reservations, tournaments) and your consent, which you give by accepting this notice."
+      },
+      "processors": {
+        "title": "Who else processes data for us",
+        "body": "Supabase (database and sign-in, servers in the EU), Vercel (app hosting), Google (only if you sign in with Google) and an email delivery service. All are bound by contract to keep the data safe and use it only for us."
+      },
+      "retention": {
+        "title": "How long",
+        "body": "As long as you have an account. When you delete it, your profile, roles and login are removed. Results of tournaments already played stay, without a link to your account."
+      },
+      "rights": {
+        "title": "Your rights",
+        "body": "You can see your data, correct it, delete your account (My account page), withdraw consent and object. You can also complain to the Commissioner for Information of Public Importance and Personal Data Protection."
+      }
+    }
+  },
+  "consent": {
+    "title": "Before you continue",
+    "intro": "To use the app, read and accept the privacy notice.",
+    "read": "Read the privacy notice",
+    "accept": "I have read and accept the privacy notice.",
+    "continue": "Continue",
+    "mustAccept": "Tick the box to continue.",
+    "failed": "Not saved. Please try again."
+  },
+  "account": {
+    "title": "My account",
+    "name": "Name",
+    "email": "Email",
+    "privacyAccepted": "Privacy notice accepted on {date}.",
+    "deleteTitle": "Delete account",
+    "deleteIntro": "Your profile, roles and login are removed. Results of tournaments already played stay, without your name. This cannot be undone.",
+    "deleteConfirm": "I understand, delete my account forever.",
+    "delete": "Delete account",
+    "deleting": "Deleting…",
+    "mustConfirm": "Tick the box to confirm.",
+    "lastSuperAdmin": "You are the only super admin. Give the role to someone else first.",
+    "failed": "Deleting failed. Please try again."
   }
 }

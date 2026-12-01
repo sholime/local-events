@@ -12,8 +12,17 @@ export async function GET(request: NextRequest) {
   const next = safeRedirectPath(searchParams.get('next'));
   if (code) {
     const supabase = await createClient();
-    const { error } = await supabase.auth.exchangeCodeForSession(code);
-    if (!error) return NextResponse.redirect(new URL(next, origin));
+    const { data, error } = await supabase.auth.exchangeCodeForSession(code);
+    if (!error) {
+      // First sign-in (or never accepted): ask for the privacy notice before anything else.
+      const { data: profile } = await supabase
+        .from('users')
+        .select('privacy_accepted_at')
+        .eq('id', data.user.id)
+        .maybeSingle();
+      const target = profile?.privacy_accepted_at ? next : `/consent?next=${encodeURIComponent(next)}`;
+      return NextResponse.redirect(new URL(target, origin));
+    }
   }
   return NextResponse.redirect(new URL('/sign-in?error=linkExpired', origin));
 }
