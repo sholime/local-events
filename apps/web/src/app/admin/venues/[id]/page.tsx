@@ -1,4 +1,5 @@
 // App admin panel: one venue, its status and its venue admins.
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getLocale, getTranslations } from 'next-intl/server';
 import { LABELS, type Language, type VenueStatus } from '@local-events/shared';
@@ -52,6 +53,10 @@ export default async function AdminVenuePage({ params }: PageProps<'/admin/venue
           </dd>
         </div>
       </dl>
+      <p className="row">
+        <Link href={`/manage/${venue.slug}`}>{t('openPanel')}</Link>
+        <Link href={`/v/${venue.slug}`}>{t('viewPage')}</Link>
+      </p>
       {canApprove && (
         <form action={setVenueStatus.bind(null, id, 'active')}>
           <button className="button" type="submit">{t('approve')}</button>

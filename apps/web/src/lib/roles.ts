@@ -23,3 +23,8 @@ export function managedVenueIds(roles: MyRole[]): string[] {
 export function canUseAdminPanel(roles: MyRole[]): boolean {
   return isSuperAdmin(roles) || managedVenueIds(roles).length > 0;
 }
+
+/** Venues this person runs as venue admin. */
+export function adminVenueIds(roles: MyRole[]): string[] {
+  return roles.filter((r) => r.role === 'venue_admin' && r.scopeId).map((r) => r.scopeId as string);
+}

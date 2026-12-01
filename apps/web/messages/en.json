@@ -15,7 +15,8 @@
     "signOut": "Sign out",
     "language": "Language",
     "account": "My account",
-    "admin": "Admin"
+    "admin": "Admin",
+    "myVenue": "My venue"
   },
   "signIn": {
     "title": "Sign in",
@@ -130,7 +131,9 @@
       "approve": "Approve",
       "disable": "Disable",
       "enable": "Enable again",
-      "admins": "Venue Admins"
+      "admins": "Venue Admins",
+      "openPanel": "Edit details and look",
+      "viewPage": "Public page"
     },
     "venueAdmins": {
       "none": "No venue admins yet.",
@@ -144,6 +147,53 @@
         "invalidEmail": "Enter a valid email address.",
         "failed": "Adding failed. Please try again."
       }
+    }
+  },
+  "venuePage": {
+    "notPublic": "This page is not public yet: you see it because you work at this venue.",
+    "logoAlt": "Logo: {name}",
+    "directions": "Directions",
+    "upcoming": "Upcoming events",
+    "noEvents": "Events are coming here soon.",
+    "edit": "Edit page"
+  },
+  "manage": {
+    "viewPage": "View the public page",
+    "details": {
+      "title": "Details",
+      "name": "Name",
+      "address": "Street and number",
+      "city": "City",
+      "point": "Point on the map (optional)",
+      "save": "Save details",
+      "saved": "Saved.",
+      "errors": {
+        "invalid": "Check the fields: all but the map point are required.",
+        "invalidPoint": "The map point should look like this: 45.2671, 19.8335",
+        "failed": "Saving failed. Please try again."
+      }
+    },
+    "theme": {
+      "title": "Look",
+      "accentColor": "Main colour",
+      "font": "Lettering style",
+      "previewButton": "Button",
+      "save": "Save look",
+      "saved": "Saved.",
+      "failed": "Saving failed. Please try again."
+    },
+    "images": {
+      "logo": "Logo",
+      "cover": "Cover image",
+      "none": "Not set.",
+      "choose": "Choose image",
+      "replace": "Replace",
+      "remove": "Remove",
+      "uploading": "Uploading…",
+      "hint": "PNG, JPG or WebP, at most 2 MB.",
+      "wrongType": "The image must be PNG, JPG or WebP.",
+      "tooBig": "The image is larger than 2 MB.",
+      "failed": "Upload failed. Please try again."
     }
   }
 }
