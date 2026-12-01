@@ -20,6 +20,13 @@ export type Role = (typeof ROLES)[number];
 export const SCOPE_TYPES = ['platform', 'venue', 'event'] as const;
 export type ScopeType = (typeof SCOPE_TYPES)[number];
 
+/**
+ * Where a venue is: a platform manager's new venue waits for a super admin's approval;
+ * a disabled venue is hidden from guests.
+ */
+export const VENUE_STATUSES = ['pending_approval', 'active', 'disabled'] as const;
+export type VenueStatus = (typeof VENUE_STATUSES)[number];
+
 /** Kinds of event. New kinds are added in code, each with its own table of specific fields. */
 export const EVENT_TYPES = ['concert', 'tournament'] as const;
 export type EventType = (typeof EVENT_TYPES)[number];
