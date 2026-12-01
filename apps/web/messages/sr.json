@@ -7,12 +7,14 @@
     "title": "Dobro došli",
     "intro": "Ovde će biti događaji iz tvog lokala.",
     "signedInAs": "Prijavljen si kao {name}.",
-    "signIn": "Prijavi se"
+    "signIn": "Prijavi se",
+    "accountDeleted": "Tvoj nalog je obrisan."
   },
   "header": {
     "signIn": "Prijava",
     "signOut": "Odjava",
-    "language": "Jezik"
+    "language": "Jezik",
+    "account": "Moj nalog"
   },
   "signIn": {
     "title": "Prijava",
@@ -26,5 +28,66 @@
     "invalidEmail": "Upiši ispravnu email adresu.",
     "failed": "Prijava nije uspela. Pokušaj ponovo.",
     "linkExpired": "Link za prijavu je istekao ili je već iskorišćen. Zatraži novi."
+  },
+  "footer": {
+    "privacy": "Privatnost"
+  },
+  "privacy": {
+    "title": "Obaveštenje o privatnosti",
+    "updated": "Poslednja izmena: 1. decembar 2026.",
+    "draft": "Radna verzija: pre puštanja u upotrebu treba upisati rukovaoca i dati tekst pravniku na proveru.",
+    "sections": {
+      "controller": {
+        "title": "Ko obrađuje podatke",
+        "body": "Rukovalac je [ime ili naziv, adresa i email za kontakt, upisati pre puštanja u upotrebu]. Lokali (Venue) koji koriste aplikaciju vide podatke ljudi koji kod njih rezervišu sto ili se prijave na turnir."
+      },
+      "data": {
+        "title": "Koje podatke prikupljamo",
+        "body": "Email adresu, ime koje prikazuješ i izabrani jezik. Ako se prijaviš preko Google-a, i ime sa Google naloga. Kada aplikaciju koristiš: rezervacije, prijave na turnire, rezultate i u kojim lokalima si bio."
+      },
+      "purpose": {
+        "title": "Zašto",
+        "body": "Da imaš nalog, da možeš da rezervišeš sto i prijaviš se na turnir, da lokal vidi ko dolazi, i da ti javimo kad je tvoj meč na redu ili kad je rezervacija potvrđena. Podatke ne prodajemo i ne koristimo za reklame."
+      },
+      "basis": {
+        "title": "Pravni osnov",
+        "body": "Izvršenje usluge koju tražiš (nalog, rezervacije, turniri) i tvoj pristanak, koji daješ kada prihvatiš ovo obaveštenje."
+      },
+      "processors": {
+        "title": "Ko još obrađuje podatke za nas",
+        "body": "Supabase (baza i prijava, serveri u EU), Vercel (hosting aplikacije), Google (samo ako se prijaviš Google nalogom) i servis za slanje emailova. Svi su obavezani ugovorom da podatke čuvaju i koriste samo za nas."
+      },
+      "retention": {
+        "title": "Koliko dugo",
+        "body": "Dok imaš nalog. Kada obrišeš nalog, brišu se profil, uloge i prijava. Rezultati odigranih turnira ostaju, ali bez veze sa tvojim nalogom."
+      },
+      "rights": {
+        "title": "Tvoja prava",
+        "body": "Imaš pravo da vidiš svoje podatke, ispraviš ih, obrišeš nalog (stranica Moj nalog), povučeš pristanak i uložiš prigovor. Pritužbu možeš podneti Povereniku za informacije od javnog značaja i zaštitu podataka o ličnosti."
+      }
+    }
+  },
+  "consent": {
+    "title": "Pre nego što nastaviš",
+    "intro": "Da bi koristio aplikaciju, pročitaj i prihvati obaveštenje o privatnosti.",
+    "read": "Pročitaj obaveštenje o privatnosti",
+    "accept": "Pročitao sam i prihvatam obaveštenje o privatnosti.",
+    "continue": "Nastavi",
+    "mustAccept": "Označi polje da bi nastavio.",
+    "failed": "Nije sačuvano. Pokušaj ponovo."
+  },
+  "account": {
+    "title": "Moj nalog",
+    "name": "Ime",
+    "email": "Email",
+    "privacyAccepted": "Obaveštenje o privatnosti prihvaćeno: {date}",
+    "deleteTitle": "Brisanje naloga",
+    "deleteIntro": "Brišu se tvoj profil, uloge i prijava. Rezultati odigranih turnira ostaju, bez tvog imena. Ovo ne može da se vrati.",
+    "deleteConfirm": "Razumem, obriši moj nalog zauvek.",
+    "delete": "Obriši nalog",
+    "deleting": "Brišem…",
+    "mustConfirm": "Označi polje da potvrdiš brisanje.",
+    "lastSuperAdmin": "Ti si jedini Super Admin. Prvo dodeli tu ulogu nekom drugom.",
+    "failed": "Brisanje nije uspelo. Pokušaj ponovo."
   }
 }

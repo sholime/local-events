@@ -60,3 +60,12 @@ input, select {
 .notice.error { border-color: var(--accent); }
 .divider { text-align: center; color: var(--muted); }
 .stack > * { margin: 0; }
+.check { display: flex; gap: 0.6rem; align-items: flex-start; }
+.check input { width: auto; margin-top: 0.3rem; }
+.button.danger { background: transparent; color: var(--accent); }
+.footer { border-top: 1px solid var(--line); margin-top: 2rem; font-size: 0.9rem; }
+dl, dd { margin: 0; }
+h2 { font-size: 1.15rem; }
+.header .brand { white-space: nowrap; }
+.header nav .button { padding: 0.35rem 0.6rem; font-size: 0.9rem; white-space: nowrap; }
+.header nav { gap: 0.4rem; }
