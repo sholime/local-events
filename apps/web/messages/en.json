@@ -14,7 +14,8 @@
     "signIn": "Sign in",
     "signOut": "Sign out",
     "language": "Language",
-    "account": "My account"
+    "account": "My account",
+    "admin": "Admin"
   },
   "signIn": {
     "title": "Sign in",
@@ -93,5 +94,56 @@
   "offline": {
     "title": "You are offline",
     "body": "Check your connection and try again. The app comes back on its own once you are online."
+  },
+  "admin": {
+    "venues": {
+      "title": "Venues",
+      "new": "New venue",
+      "empty": "No venues yet."
+    },
+    "venueForm": {
+      "title": "New venue",
+      "needsApproval": "A new venue waits for a Super Admin to approve it.",
+      "name": "Name",
+      "slug": "Page address",
+      "slugHint": "Lowercase letters, digits and dashes, e.g. pikado-i-pivo-bar. It does not change later.",
+      "address": "Street and number",
+      "city": "City",
+      "point": "Point on the map (optional)",
+      "pointHint": "In Google Maps right-click the venue, click the coordinates to copy them and paste here.",
+      "create": "Create",
+      "saving": "Saving…",
+      "errors": {
+        "invalid": "Check the fields: all but the map point are required.",
+        "invalidPoint": "The map point should look like this: 45.2671, 19.8335",
+        "slugTaken": "That page address is taken. Choose another.",
+        "notAllowed": "You are not allowed to create venues.",
+        "failed": "Saving failed. Please try again."
+      }
+    },
+    "venue": {
+      "status": "Status",
+      "address": "Address",
+      "slug": "Page",
+      "point": "Point on the map",
+      "noPoint": "Not set",
+      "approve": "Approve",
+      "disable": "Disable",
+      "enable": "Enable again",
+      "admins": "Venue Admins"
+    },
+    "venueAdmins": {
+      "none": "No venue admins yet.",
+      "email": "Email of the person",
+      "emailHint": "The person must sign in to the app first. Enter the exact email they signed in with.",
+      "add": "Add venue admin",
+      "added": "{email} is now a venue admin.",
+      "remove": "Remove",
+      "errors": {
+        "noAccount": "There is no account with that email. Ask the person to sign in first.",
+        "invalidEmail": "Enter a valid email address.",
+        "failed": "Adding failed. Please try again."
+      }
+    }
   }
 }

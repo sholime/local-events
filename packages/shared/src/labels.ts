@@ -12,11 +12,13 @@ import type {
   Role,
   TableShape,
   TournamentFormat,
+  VenueStatus,
 } from './enums.ts';
 
 export type Labels = {
   language: Record<Language, string>;
   role: Record<Role, string>;
+  venueStatus: Record<VenueStatus, string>;
   eventType: Record<EventType, string>;
   eventStatus: Record<EventStatus, string>;
   reservationMode: Record<ReservationMode, string>;
@@ -35,6 +37,7 @@ export const LABELS: Record<Language, Labels> = {
       venue_admin: 'Venue Admin',
       event_manager: 'Event Manager',
     },
+    venueStatus: { pending_approval: 'Čeka odobrenje', active: 'Aktivan', disabled: 'Isključen' },
     eventType: { concert: 'Svirka', tournament: 'Turnir' },
     eventStatus: { draft: 'Nacrt', published: 'Objavljen', cancelled: 'Otkazan', finished: 'Završen' },
     reservationMode: { open: 'Slobodna rezervacija', on_request: 'Rezervacija na zahtev', closed: 'Bez rezervacija' },
@@ -58,6 +61,7 @@ export const LABELS: Record<Language, Labels> = {
       venue_admin: 'Venue Admin',
       event_manager: 'Event Manager',
     },
+    venueStatus: { pending_approval: 'Waiting for approval', active: 'Active', disabled: 'Disabled' },
     eventType: { concert: 'Concert', tournament: 'Tournament' },
     eventStatus: { draft: 'Draft', published: 'Published', cancelled: 'Cancelled', finished: 'Finished' },
     reservationMode: { open: 'Open reservations', on_request: 'Reservations on request', closed: 'No reservations' },

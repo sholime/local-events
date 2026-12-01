@@ -14,7 +14,8 @@
     "signIn": "Prijava",
     "signOut": "Odjava",
     "language": "Jezik",
-    "account": "Moj nalog"
+    "account": "Moj nalog",
+    "admin": "Admin"
   },
   "signIn": {
     "title": "Prijava",
@@ -93,5 +94,56 @@
   "offline": {
     "title": "Nema interneta",
     "body": "Proveri vezu i pokušaj ponovo. Aplikacija će se sama vratiti kad veza proradi."
+  },
+  "admin": {
+    "venues": {
+      "title": "Venue-i",
+      "new": "Novi Venue",
+      "empty": "Još nema nijednog Venue-a."
+    },
+    "venueForm": {
+      "title": "Novi Venue",
+      "needsApproval": "Novi Venue čeka da ga Super Admin odobri.",
+      "name": "Naziv",
+      "slug": "Adresa stranice",
+      "slugHint": "Mala slova, brojevi i crtice, npr. pikado-i-pivo-bar. Kasnije se ne menja.",
+      "address": "Ulica i broj",
+      "city": "Grad",
+      "point": "Tačka na mapi (nije obavezno)",
+      "pointHint": "U Google mapama desni klik na lokal, klikni na koordinate da ih kopiraš i nalepi ovde.",
+      "create": "Napravi",
+      "saving": "Čuvam…",
+      "errors": {
+        "invalid": "Proveri polja: sva osim tačke na mapi su obavezna.",
+        "invalidPoint": "Tačka na mapi treba da izgleda ovako: 45.2671, 19.8335",
+        "slugTaken": "Ta adresa stranice je zauzeta. Izaberi drugu.",
+        "notAllowed": "Nemaš pravo da praviš Venue.",
+        "failed": "Čuvanje nije uspelo. Pokušaj ponovo."
+      }
+    },
+    "venue": {
+      "status": "Status",
+      "address": "Adresa",
+      "slug": "Stranica",
+      "point": "Tačka na mapi",
+      "noPoint": "Nije upisana",
+      "approve": "Odobri",
+      "disable": "Isključi",
+      "enable": "Uključi ponovo",
+      "admins": "Venue Admini"
+    },
+    "venueAdmins": {
+      "none": "Još nema Venue Admina.",
+      "email": "Email nove osobe",
+      "emailHint": "Osoba mora prvo da se prijavi u aplikaciju. Upiši tačan email kojim se prijavila.",
+      "add": "Dodaj Venue Admina",
+      "added": "{email} je sada Venue Admin.",
+      "remove": "Ukloni",
+      "errors": {
+        "noAccount": "Ne postoji nalog sa tim emailom. Neka se osoba prvo prijavi.",
+        "invalidEmail": "Upiši ispravnu email adresu.",
+        "failed": "Dodavanje nije uspelo. Pokušaj ponovo."
+      }
+    }
   }
 }
