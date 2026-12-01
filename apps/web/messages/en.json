@@ -89,5 +89,9 @@
     "mustConfirm": "Tick the box to confirm.",
     "lastSuperAdmin": "You are the only super admin. Give the role to someone else first.",
     "failed": "Deleting failed. Please try again."
+  },
+  "offline": {
+    "title": "You are offline",
+    "body": "Check your connection and try again. The app comes back on its own once you are online."
   }
 }

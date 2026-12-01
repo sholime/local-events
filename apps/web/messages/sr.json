@@ -89,5 +89,9 @@
     "mustConfirm": "Označi polje da potvrdiš brisanje.",
     "lastSuperAdmin": "Ti si jedini Super Admin. Prvo dodeli tu ulogu nekom drugom.",
     "failed": "Brisanje nije uspelo. Pokušaj ponovo."
+  },
+  "offline": {
+    "title": "Nema interneta",
+    "body": "Proveri vezu i pokušaj ponovo. Aplikacija će se sama vratiti kad veza proradi."
   }
 }
