@@ -27,6 +27,10 @@ export type ScopeType = (typeof SCOPE_TYPES)[number];
 export const VENUE_STATUSES = ['pending_approval', 'active', 'disabled'] as const;
 export type VenueStatus = (typeof VENUE_STATUSES)[number];
 
+/** Font styles a venue can pick for its pages; the app maps each to fonts every phone has. */
+export const VENUE_FONTS = ['system', 'serif', 'rounded'] as const;
+export type VenueFont = (typeof VENUE_FONTS)[number];
+
 /** Kinds of event. New kinds are added in code, each with its own table of specific fields. */
 export const EVENT_TYPES = ['concert', 'tournament'] as const;
 export type EventType = (typeof EVENT_TYPES)[number];

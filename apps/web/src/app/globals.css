@@ -77,3 +77,11 @@ small { font-size: 0.85rem; }
 /* Narrow phones: the buttons move under the app name instead of pushing the page wider. */
 .header { flex-wrap: wrap; row-gap: 0.5rem; }
 .header nav { flex-wrap: wrap; justify-content: flex-end; margin-left: auto; }
+/* Venue pages */
+.venue-cover { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius); }
+.venue-logo { width: 72px; height: 72px; object-fit: contain; border-radius: var(--radius); background: #fff; }
+.venue-head { display: flex; gap: 0.9rem; align-items: center; }
+.venue-head h1 { margin: 0; }
+.venue h1, .venue h2 { font-family: inherit; }
+.theme-preview { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding: 0.75rem; border: 1px solid var(--line); border-radius: var(--radius); }
+input.color { width: 3.5rem; height: 2.5rem; padding: 0.2rem; }

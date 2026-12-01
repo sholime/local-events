@@ -15,7 +15,8 @@
     "signOut": "Odjava",
     "language": "Jezik",
     "account": "Moj nalog",
-    "admin": "Admin"
+    "admin": "Admin",
+    "myVenue": "Moj lokal"
   },
   "signIn": {
     "title": "Prijava",
@@ -130,7 +131,9 @@
       "approve": "Odobri",
       "disable": "Isključi",
       "enable": "Uključi ponovo",
-      "admins": "Venue Admini"
+      "admins": "Venue Admini",
+      "openPanel": "Uredi podatke i izgled",
+      "viewPage": "Javna stranica"
     },
     "venueAdmins": {
       "none": "Još nema Venue Admina.",
@@ -144,6 +147,53 @@
         "invalidEmail": "Upiši ispravnu email adresu.",
         "failed": "Dodavanje nije uspelo. Pokušaj ponovo."
       }
+    }
+  },
+  "venuePage": {
+    "notPublic": "Ova stranica još nije javna: vidiš je jer radiš u ovom lokalu.",
+    "logoAlt": "Logo: {name}",
+    "directions": "Kako do nas",
+    "upcoming": "Predstojeći događaji",
+    "noEvents": "Uskoro ovde stižu događaji.",
+    "edit": "Uredi stranicu"
+  },
+  "manage": {
+    "viewPage": "Pogledaj javnu stranicu",
+    "details": {
+      "title": "Podaci",
+      "name": "Naziv",
+      "address": "Ulica i broj",
+      "city": "Grad",
+      "point": "Tačka na mapi (nije obavezno)",
+      "save": "Sačuvaj podatke",
+      "saved": "Sačuvano.",
+      "errors": {
+        "invalid": "Proveri polja: sva osim tačke na mapi su obavezna.",
+        "invalidPoint": "Tačka na mapi treba da izgleda ovako: 45.2671, 19.8335",
+        "failed": "Čuvanje nije uspelo. Pokušaj ponovo."
+      }
+    },
+    "theme": {
+      "title": "Izgled",
+      "accentColor": "Glavna boja",
+      "font": "Stil slova",
+      "previewButton": "Dugme",
+      "save": "Sačuvaj izgled",
+      "saved": "Sačuvano.",
+      "failed": "Čuvanje nije uspelo. Pokušaj ponovo."
+    },
+    "images": {
+      "logo": "Logo",
+      "cover": "Naslovna slika",
+      "none": "Nije postavljena.",
+      "choose": "Izaberi sliku",
+      "replace": "Zameni",
+      "remove": "Ukloni",
+      "uploading": "Šaljem…",
+      "hint": "PNG, JPG ili WebP, najviše 2 MB.",
+      "wrongType": "Slika mora biti PNG, JPG ili WebP.",
+      "tooBig": "Slika je veća od 2 MB.",
+      "failed": "Slanje nije uspelo. Pokušaj ponovo."
     }
   }
 }
