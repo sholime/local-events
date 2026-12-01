@@ -4,11 +4,17 @@ import { NextIntlClientProvider } from 'next-intl';
 import { getLocale, getTranslations } from 'next-intl/server';
 import { Footer } from '@/components/footer';
 import { Header } from '@/components/header';
+import { ServiceWorker } from '@/components/service-worker';
 import './globals.css';
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations('app');
-  return { title: t('name'), description: t('description') };
+  return {
+    title: t('name'),
+    description: t('description'),
+    appleWebApp: { capable: true, title: t('name'), statusBarStyle: 'default' },
+    icons: { apple: '/icons/apple-touch-icon.png' },
+  };
 }
 
 export const viewport: Viewport = { themeColor: '#b4442c', width: 'device-width', initialScale: 1 };
@@ -22,6 +28,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           <Header />
           <main className="container">{children}</main>
           <Footer />
+          <ServiceWorker />
         </NextIntlClientProvider>
       </body>
     </html>
